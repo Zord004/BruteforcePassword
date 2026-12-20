@@ -3,6 +3,10 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
+.idea/
+.out/
+*.iml
+*.class
 
 ### Eclipse ###
 .apt_generated
@@ -28,3 +32,4 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
